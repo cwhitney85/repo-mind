@@ -1,0 +1,16 @@
+# pnpm >= 10 reads settings from here, not from the package.json "pnpm" field.
+
+# Packages allowed to run native build/postinstall scripts:
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+  protobufjs: true
+  sharp: true
+  unrs-resolver: true
+  "@tailwindcss/oxide": true
+
+# openai@6.47.0 predates the policy being enabled here (already in the
+# committed lockfile and in use); exclude it from the release-age check
+# rather than weakening the check globally.
+minimumReleaseAgeExclude:
+  - openai

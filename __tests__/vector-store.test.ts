@@ -1,6 +1,5 @@
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 
@@ -15,7 +14,7 @@ import {
 } from "@/lib/vector-store";
 import type { Chunk } from "@/lib/types";
 
-const TEST_DB_DIR = path.join(fileURLToPath(new URL(".", import.meta.url)), ".tmp-db");
+const TEST_DB_DIR = path.join(import.meta.dirname, ".tmp-db");
 const TEST_DB_PATH = path.join(TEST_DB_DIR, "test.db");
 
 const REPO = "https://github.com/octocat/hello-world";
