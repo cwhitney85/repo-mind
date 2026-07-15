@@ -8,9 +8,3 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
   "@tailwindcss/oxide": true
-
-# openai@6.47.0 predates the policy being enabled here (already in the
-# committed lockfile and in use); exclude it from the release-age check
-# rather than weakening the check globally.
-minimumReleaseAgeExclude:
-  - openai

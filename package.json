@@ -20,7 +20,7 @@
     "better-sqlite3": "^12.11.1",
     "next": "^15",
     "octokit": "^5.0.5",
-    "openai": "^6.47.0",
+    "openai": "6.46.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "react-syntax-highlighter": "^16.1.1",
