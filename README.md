@@ -15,7 +15,7 @@ line citations (RAG).
 
 ## Requirements
 
-- Node.js 20+ and pnpm 9 (pinned via `packageManager`; run `corepack enable` if needed)
+- Node.js 20.19+ (tested on 24) and pnpm 11 (pinned via `packageManager`; run `corepack enable` if needed)
 - An [OpenRouter](https://openrouter.ai/) API key for chat
 
 ## Setup
