@@ -69,3 +69,10 @@ export interface Citation {
   content: string;
   score: number;
 }
+
+/** Newline-delimited JSON events streamed by the chat endpoint. */
+export type ChatStreamEvent =
+  | { type: "sources"; sources: Citation[] }
+  | { type: "delta"; text: string }
+  | { type: "error"; error: string }
+  | { type: "done" };
