@@ -33,9 +33,12 @@
     "eslint-config-next": "^15",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "^4.1.10"
+    "vitest": "^3.2.7"
   },
   "pnpm": {
+    "overrides": {
+      "vite": "^6.3.5"
+    },
     "onlyBuiltDependencies": [
       "better-sqlite3",
       "sharp",

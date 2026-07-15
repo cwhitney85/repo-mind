@@ -60,6 +60,9 @@ export function chunkFile(
       }
     }
 
+    // Never end a chunk on blank lines — they add no content and skew line ranges.
+    while (end > start && lines[end].trim() === "") end -= 1;
+
     // Guard against pathological single lines longer than maxChars.
     if (end < start) end = start;
 
